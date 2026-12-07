@@ -30,7 +30,7 @@ import lombok.Getter;
 @Getter
 public class LettuceConnection implements IRedisConnection {
 
-    private Logger logger;
+    private final Logger logger;
     private final LettuceRedisCache cache;
     private final LettuceAsyncRedisCache asyncCache;
     private final FulcrumLoqui loqui;
